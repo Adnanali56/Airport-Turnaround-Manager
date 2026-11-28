@@ -1,0 +1,25 @@
+# Build output
+airport
+airport.exe
+tests/run_tests
+tests/run_tests.exe
+tests/heap_trace
+tests/heap_trace.exe
+tests/tmp_data/
+build/
+cmake-build-*/
+*.o
+*.obj
+
+# Runtime artefacts (the four CSV files and performance_log.csv ARE committed)
+data/backups/
+data/benchmark_tmp/
+data/export_*.txt
+*.tmp
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+__pycache__/
